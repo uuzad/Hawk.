@@ -29,3 +29,6 @@ The GitHub Actions workflow builds an unsigned app bundle and packages it as an 
 - A password-encrypted backup format for Export/Import, including the key material required to restore encrypted conversations.
 
 Cryptography must be designed and tested as a complete protocol before describing messages as end-to-end encrypted.
+
+
+Builds are triggered automatically by pushes to `main`. The generated IPA is unsigned and must be signed with a valid certificate before installation on a physical iPhone.
