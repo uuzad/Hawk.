@@ -1,0 +1,111 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {};
+  objectVersion = 56;
+  objects = {
+
+/* Begin PBXBuildFile section */
+    A00000000000000000000001 /* HAWQApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001 /* HAWQApp.swift */; };
+    A00000000000000000000002 /* IdentityStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000002 /* IdentityStore.swift */; };
+    A00000000000000000000003 /* HAWQLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000003 /* HAWQLanguage.swift */; };
+    A00000000000000000000004 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000004 /* RootView.swift */; };
+    A00000000000000000000005 /* ChatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000005 /* ChatsView.swift */; };
+    A00000000000000000000006 /* ChannelsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000006 /* ChannelsView.swift */; };
+    A00000000000000000000007 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000007 /* SettingsView.swift */; };
+    A00000000000000000000008 /* NearbyPeerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000008 /* NearbyPeerService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+    B00000000000000000000001 /* HAWQApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HAWQApp.swift; sourceTree = "<group>"; };
+    B00000000000000000000002 /* IdentityStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityStore.swift; sourceTree = "<group>"; };
+    B00000000000000000000003 /* HAWQLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HAWQLanguage.swift; sourceTree = "<group>"; };
+    B00000000000000000000004 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+    B00000000000000000000005 /* ChatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatsView.swift; sourceTree = "<group>"; };
+    B00000000000000000000006 /* ChannelsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelsView.swift; sourceTree = "<group>"; };
+    B00000000000000000000007 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+    B00000000000000000000008 /* NearbyPeerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyPeerService.swift; sourceTree = "<group>"; };
+    B00000000000000000000009 /* HAWQ.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HAWQ.app; sourceTree = BUILT_PRODUCTS_DIR; };
+    B00000000000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+    C00000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+    D00000000000000000000001 = {
+      isa = PBXGroup;
+      children = (D00000000000000000000002 /* HAWQ */, D00000000000000000000003 /* Products */);
+      sourceTree = "<group>";
+    };
+    D00000000000000000000002 /* HAWQ */ = {
+      isa = PBXGroup;
+      children = (D00000000000000000000004 /* App */, D00000000000000000000005 /* Features */, D00000000000000000000006 /* Networking */);
+      path = HAWQ;
+      sourceTree = "<group>";
+    };
+    D00000000000000000000004 /* App */ = {isa = PBXGroup; children = (B00000000000000000000001, B00000000000000000000002, B00000000000000000000003); path = App; sourceTree = "<group>"; };
+    D00000000000000000000005 /* Features */ = {isa = PBXGroup; children = (B00000000000000000000004, B00000000000000000000005, B00000000000000000000006, B00000000000000000000007); path = Features; sourceTree = "<group>"; };
+    D00000000000000000000006 /* Networking */ = {isa = PBXGroup; children = (B00000000000000000000008); path = Networking; sourceTree = "<group>"; };
+    D00000000000000000000003 /* Products */ = {isa = PBXGroup; children = (B00000000000000000000009); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+    E00000000000000000000001 /* HAWQ */ = {
+      isa = PBXNativeTarget;
+      buildConfigurationList = F00000000000000000000002 /* Build configuration list for PBXNativeTarget "HAWQ" */;
+      buildPhases = (C00000000000000000000002 /* Sources */, C00000000000000000000001 /* Frameworks */, C00000000000000000000003 /* Resources */);
+      buildRules = ();
+      dependencies = ();
+      name = HAWQ;
+      productName = HAWQ;
+      productReference = B00000000000000000000009 /* HAWQ.app */;
+      productType = "com.apple.product-type.application";
+    };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+    E00000000000000000000002 /* Project object */ = {
+      isa = PBXProject;
+      attributes = {BuildIndependentTargetsIn parallel = 1; LastUpgradeCheck = 1640;};
+      buildConfigurationList = F00000000000000000000001 /* Build configuration list for PBXProject */;
+      compatibilityVersion = "Xcode 14.0";
+      developmentRegion = en;
+      hasScannedForEncodings = 0;
+      knownRegions = (en, Base, ru);
+      mainGroup = D00000000000000000000001;
+      productRefGroup = D00000000000000000000003;
+      projectDirPath = "";
+      projectRoot = "";
+      targets = (E00000000000000000000001 /* HAWQ */);
+    };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+    C00000000000000000000003 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+    C00000000000000000000002 /* Sources */ = {
+      isa = PBXSourcesBuildPhase;
+      buildActionMask = 2147483647;
+      files = (A00000000000000000000001, A00000000000000000000002, A00000000000000000000003, A00000000000000000000004, A00000000000000000000005, A00000000000000000000006, A00000000000000000000007, A00000000000000000000008);
+      runOnlyForDeploymentPostprocessing = 0;
+    };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+    F00000000000000000000003 /* Debug project */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0;}; name = Debug; };
+    F00000000000000000000004 /* Release project */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0;}; name = Release; };
+    F00000000000000000000005 /* Debug target */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = HAWQ.; INFOPLIST_KEY_UILaunchScreen_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; PRODUCT_BUNDLE_IDENTIFIER = app.hawq.messenger; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1";}; name = Debug; };
+    F00000000000000000000006 /* Release target */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = HAWQ.; INFOPLIST_KEY_UILaunchScreen_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; PRODUCT_BUNDLE_IDENTIFIER = app.hawq.messenger; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1";}; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+    F00000000000000000000001 /* Build configuration list for PBXProject */ = {isa = XCConfigurationList; buildConfigurations = (F00000000000000000000003, F00000000000000000000004); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    F00000000000000000000002 /* Build configuration list for PBXNativeTarget "HAWQ" */ = {isa = XCConfigurationList; buildConfigurations = (F00000000000000000000005, F00000000000000000000006); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+  };
+  rootObject = E00000000000000000000002 /* Project object */;
+}
