@@ -5,9 +5,16 @@ on:
   push:
     branches: [main]
 
+# Keep only the newest build for this branch. A new push cancels an older queued build.
+concurrency:
+  group: hawq-ipa-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
-    runs-on: macos-15
+    # iOS apps must be compiled with Xcode on macOS. This uses GitHub's hosted Mac,
+    # so no Mac computer is needed locally.
+    runs-on: macos-14
     steps:
       - name: Checkout
         uses: actions/checkout@v4
